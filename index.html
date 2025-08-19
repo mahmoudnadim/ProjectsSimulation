@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins display=swap" rel="stylesheet">
+  <title>Projects Simulation</title>
+</head>
+
+<body>
+
+  <nav class='text-center text-3xl'><a href="/ProjectsSimulation/">Projects Simulation</a></nav>
+  <div class="CP heroContainer">
+    <div class="heroLeft">
+      <p class="heroTitle">Showcasing Inspiring Web Projects & Designs</p>
+      <p class="heroDesc">Explore professional project demos and visuals crafted to spark new digital ideas.</p>
+    </div>
+    <div class="heroRight">
+      <img src="./assets/images/heroImg.png" alt="" />
+    </div>
+  </div>
+  <div class="main">
+    <div class="section section_1">
+      <div class="sectionImg"><img src="./assets/images//EcommerceMockup.png" alt="" /></div>
+      <div class="sectionContent">
+        <p class="sectionTitle">
+          E-Commerce | Smart Cart with Quantity Control
+        </p>
+        <p class="sectionDesc">
+          A responsive eCommerce system where customers can add items to their cart, adjust quantities with ease, and enjoy a smooth checkout experience.
+        </p>
+        <a href="https://mahmoudnadim.github.io/FashionEcommerce/" class="linkBtn">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+    <div class="section section_2">
+      <div class="sectionImg"><img src="./assets/images/PosPgwMockup.png" alt="" /></div>
+      <div class="sectionContent">
+        <p class="sectionTitle">
+          TikTok Coin Recharge Project
+        </p>
+        <p class="sectionDesc">
+          A simple and responsive platform to buy TikTok coins with preset or custom packages, supporting secure payments for a seamless experience.
+        </p>
+        <a href="https://pos-pgw.vercel.app/" class="linkBtn">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+  </div>
+  <footer><p class="footerText"></p></footer>
+
+  <script>
+    const year = new Date().getFullYear().toString()
+    document.querySelector(".footerText").innerHTML = `All Rights Reserved ${year} &copy;`
+  </script>
+</body>
+</html>
