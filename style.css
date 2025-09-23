@@ -1,13 +1,20 @@
-nav {
-  font-weight: 500;
-  padding: 1.5rem 0;
-}
 * {
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
 }
 .CP {
   padding: 4rem 8rem;
+}
+nav{
+    padding: 1.5rem 8rem;
+}
+.logo{
+    font-size: 2rem;
+    font-weight: 500;
+    color: #005ade;
+}
+.navLink{
+    font-size: 1.3rem;
 }
 .heroContainer{
     display: flex;
@@ -18,7 +25,7 @@ nav {
     border-bottom: 4px solid #fdfdfd;
     height: 70vh;
     overflow: hidden;
-  }
+}
 .heroContainer img{
     height: 100%;
     width: auto;
@@ -95,11 +102,30 @@ footer{
   background: #e5e5e5;
 }
 
-
+@media (max-width:1280px){
+  .heroContainer{
+    gap: 2rem;
+  }
+  .heroTitle{
+    font-size: 2rem;
+  }
+  .heroLeft, .heroRight{
+    width: calc(50% - 2rem);
+  }
+}
 @media (max-width:992px){
 
 }
 @media (max-width:765px){
+  nav{
+    padding: 1rem 3rem !important;
+  }
+  .logo{
+    font-size: 1.3rem;
+  }
+  .navLink{
+    font-size: 1.1rem;
+  }
   .heroContainer{
     padding: 4rem 2.5rem !important;
     text-align: center;
